@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-indore-resume-template?ref=github)
 
-![IIT Indore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257bf-03ac-71c2-a7d5-56e632fd9f3a/1796793934988.webp)
+![IIT Indore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257bf-03ac-71c2-a7d5-56e632fd9f3a/1796793934988.webp)
 
 [Download the sample PDF](iit-indore-resume-template.pdf)
 
